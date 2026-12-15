@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Самарканд — культура и традиции Узбекистана</title>
+<meta name="description" content="Учебный сайт о культуре и традициях Самарканда и Узбекистана: архитектура, праздники, кухня, ремёсла, музыка.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span><span>Самарканд<small>культура и традиции Узбекистана</small></span></a>
+    <nav aria-label="Разделы сайта"><ul class="menu">
+<li><a href="index.html" aria-current="page">Главная</a></li>
+<li><a href="history.html">История и архитектура</a></li>
+<li><a href="traditions.html">Традиции и праздники</a></li>
+<li><a href="cuisine.html">Кухня</a></li>
+<li><a href="crafts.html">Ремёсла</a></li>
+<li><a href="music.html">Музыка и танец</a></li>
+<li><a href="sources.html">Источники</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main class="wrap page">
+
+
+<section class="hero">
+  <img src="img/registan.jpg" width="1100" height="825" alt="Площадь Регистан в Самарканде: три медресе с куполами и минаретами">
+  <div class="hero-text">
+    <h1>Самарканд — жемчужина Востока</h1>
+    <p>Культура и традиции Узбекистана на примере одного из древнейших городов мира</p>
+  </div>
+</section>
+<section class="block intro">
+  <p>Самарканд — один из древнейших городов мира и культурное сердце Узбекистана. В 2007 году город отметил своё 2750-летие. Он стоял на Великом шёлковом пути, где встречались купцы, учёные и мастера из Китая, Индии, Персии и Европы, а в конце XIV века стал столицей державы Амира Тимура.</p>
+  <p>В 2001 году исторический центр города был включён в Список всемирного наследия ЮНЕСКО под названием «Самарканд — перекрёсток культур». Но культура Самарканда — это не только памятники. Это праздники и обычаи, кухня, ремёсла, музыка и танец, которые передаются из поколения в поколение. Им посвящены разделы сайта.</p>
+</section>
+<section class="block">
+  <h2>Разделы сайта</h2>
+  <div class="cards">
+<a class="card" href="history.html"><img src="img/registan.jpg" width="1100" height="825" alt="" loading="lazy"><span class="card-body"><strong>История и архитектура</strong><span>Регистан, Гур-Эмир, Шахи-Зинда, Биби-Ханым и обсерватория Улугбека.</span></span></a>
+<a class="card" href="traditions.html"><img src="img/sumalak.jpg" width="1100" height="825" alt="" loading="lazy"><span class="card-body"><strong>Традиции и праздники</strong><span>Навруз и сумаляк, гостеприимство, махалля, узбекская свадьба.</span></span></a>
+<a class="card" href="cuisine.html"><img src="img/plov.jpg" width="1100" height="828" alt="" loading="lazy"><span class="card-body"><strong>Кухня</strong><span>Самаркандский плов, лепёшки из тандыра, Сиабский базар и чай.</span></span></a>
+<a class="card" href="crafts.html"><img src="img/suzani.jpg" width="836" height="1100" alt="" loading="lazy"><span class="card-body"><strong>Ремёсла</strong><span>Самаркандская бумага, сюзане, изразцы и шёлковые ткани.</span></span></a>
+<a class="card" href="music.html"><img src="img/dance.jpg" width="1100" height="733" alt="" loading="lazy"><span class="card-body"><strong>Музыка и танец</strong><span>Шашмаком, дойра и три школы узбекского танца.</span></span></a>
+  </div>
+</section>
+<section class="block facts">
+  <h2>Самарканд в цифрах и датах</h2>
+  <ul>
+    <li><strong>2750 лет</strong> — возраст города, отмеченный в 2007 году.</li>
+    <li><strong>2001 год</strong> — Самарканд внесён в Список всемирного наследия ЮНЕСКО.</li>
+    <li><strong>3 медресе</strong> образуют ансамбль площади Регистан: Улугбека, Шердор и Тилля-Кари.</li>
+    <li><strong>2016 год</strong> — культура и традиции плова внесены в список нематериального наследия ЮНЕСКО.</li>
+  </ul>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Учебный сайт, созданный в рамках лабораторной работы №7. Тексты — собственные, по материалам источников, перечисленных на странице <a href="sources.html">«Источники»</a>.</p>
+    <p>Фотографии — Wikimedia Commons, авторы и лицензии указаны на странице <a href="sources.html#photos">«Источники»</a>.</p>
+    <p class="load-time" id="load-time"></p>
+<script>
+window.addEventListener("load", function () {
+  setTimeout(function () {
+    var n = performance.getEntriesByType ? performance.getEntriesByType("navigation")[0] : null;
+    var ms = n ? n.loadEventEnd - n.startTime : performance.timing.loadEventEnd - performance.timing.navigationStart;
+    if (ms > 0) document.getElementById("load-time").textContent =
+      "Время загрузки главной страницы: " + (ms / 1000).toFixed(2).replace(".", ",") + " с";
+  }, 0);
+});
+</script>
+  </div>
+</footer>
+</body>
+</html>
